@@ -1,5 +1,7 @@
 # Exploratory Data Analysis — Titanic Dataset
 
+<p align="center"><img src="assets/titanic-banner.svg" alt="Line drawing of the RMS Titanic with the project title" width="100%"></p>
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nahidhashik/Exploratory-Data-Analysis-Titanic-Dataset/blob/main/Exploratory_Data_Analysis_Titanic_Dataset.ipynb)
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-data%20analysis-150458?logo=pandas&logoColor=white)
@@ -15,7 +17,6 @@ A beginner-friendly exploratory data analysis (EDA) of the classic **Titanic pas
 | **Dataset** | Titanic `train.csv` (Kaggle *Titanic — Machine Learning from Disaster*): 891 passengers, 12 columns |
 | **Tools** | Python, pandas, NumPy, Matplotlib, Seaborn, Google Colab |
 | **Level** | Beginner: pandas fundamentals for EDA |
-| **Context** | Module 6 of my AI/ML course at Ostad |
 
 ## Dataset
 
